@@ -49,11 +49,11 @@ In most jurisdictions (notably excluding the US), blockchain-based fundraising t
 Strict US securities laws are intended to prevent fraud, and for this a strong centralized watchdog, such as US Securities and Exchange Commission, is needed. But the advance of decentralized technology can introduce some form of community and decentralized issuer vetting, which might eventually replace centralized regulators.
 Having crowdfunding as one of EARTHS platform’s main use cases means that some form of decentralized KYC/AML must be integrated into the system core. To that end we are realizing a decentralized reputation system, which should eliminate unscrupulous actors on the EARTHS blockchain.
 
-Lightweight clients, two-tier architecture, Proof of Stake, and usability.
+## Lightweight clients, two-tier architecture, Proof of Stake, and usability.
 
-Technical motivation.
+### Technical motivation.
 
-Two-tier architecture and lightweight clients.
+## Two-tier architecture and lightweight clients.
 
 The classic Bitcoin approach is essentially a way to synchronize a distributed system through common transaction logs. It requires that each network node store the full copy of the transaction history. Obviously this does not scale well, since eventually not every node will be able to store the full history. There are different ways to mitigate this — a simplified payment verification procedure that allows storage of only that data essential for a given node; off-chain transactions; bidirectional payment tunnels; reducing blockchain bloat; working directly with the system state [8]. With the simplest approach, where all nodes are equal at Genesis block, centralization may emerge as low-capacity nodes have to rely on full, high-capacity nodes that can afford to store the full blockchain. Effectively, a two-tier architecture emerges.
 Does this make the system inherently centralized? No, since a new node can always enter the network and become a full node if it has sufficient resources.
