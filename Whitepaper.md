@@ -85,11 +85,11 @@ EARTHS platform is being built with mass adoption in mind from the start. In thi
 
 References.
 
-[1] https://github.com/ethereum/wiki/wiki/White-Paper
-[2] http://multigateway.org/
-[3] https://github.com/Tosch110/SuperNet-Lite
-[4] https://github.com/CounterpartyXCP
-[5] https://github.com/OpenAssets/open-assets-protocol
-[6] https://github.com/OmniLayer/spec
-[7] http://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt
-[8] http://arxiv.org/abs/1603.07926
+1. [1] https://github.com/ethereum/wiki/wiki/White-Paper
+1. [2] http://multigateway.org/
+1. [3] https://github.com/Tosch110/SuperNet-Lite
+1. [4] https://github.com/CounterpartyXCP
+1. [5] https://github.com/OpenAssets/open-assets-protocol
+1. [6] https://github.com/OmniLayer/spec
+1. [7] http://wiki.nxtcrypto.org/wiki/Whitepaper:Nxt
+1. [8] http://arxiv.org/abs/1603.07926
