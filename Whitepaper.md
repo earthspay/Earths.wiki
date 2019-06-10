@@ -1,6 +1,6 @@
 # EARTHS Whitepaper
 
-Abstract
+## Abstract
 
 EARTHS is a decentralized blockchain platform focusing on custom blockchain tokens operations. National currencies transfer is maintained on the EARTHS blockchain through compliant gateway operators. Decentralized token exchange facilitates fundraising, crowdfunding, and trading of financial instruments on the blockchain. Lightweight clients provide an easy installation procedure and a flat learning curve for end users.
 
