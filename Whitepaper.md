@@ -79,6 +79,10 @@ Asset-to-asset trading makes it possible to provide a stock market-like trading 
 EARTHS targets in the first place community-based development and projects. To that end decentralized voting and messaging are implemented. It will allow for a DAO-like experience in managing community projects, whilst remaining straightforward from a technical point of view.
 EARTHS will allow payment of network transaction fees in custom tokens (assets). Along with the transaction in question, an order to exchange the asset into the main network token is sent to the decentralized exchange, and the transaction can be included in the next block only after that order has been executed.
 
+## Universal Basic Income
+
+One of the targets in creating the EARTHS platform was to implement the Universal Base Income program for all comers. To do this, an IPU (International Payment Unit) token was created on the EARTHS platform. Anyone who has completed a registration form for receiving UBI on the website will receive EARTHS and IPU tokens every month.
+
 ## Conclusion.
 
 EARTHS platform is being built with mass adoption in mind from the start. In this general overview we have attempted to show the technical solutions that may be used to give the end-user previously unseen opportunities, and to pave the way for the rapid adoption of blockchain technology.
