@@ -81,7 +81,7 @@ EARTHS will allow payment of network transaction fees in custom tokens (assets).
 
 ## Universal Basic Income
 
-One of the targets in creating the EARTHS platform was to implement the Universal Base Income program for all comers. To do this, an IPU (International Payment Unit) token was created on the EARTHS platform. Anyone who has completed a registration form for receiving UBI on the website will receive EARTHS and IPU tokens every month.
+One of the targets in creating the EARTHS platform was to implement the Universal Basic Income program for all comers. To do this, an IPU (International Payment Unit) token was created on the EARTHS platform. Anyone who has completed a registration form for receiving UBI on the website will receive EARTHS and IPU tokens every month.
 
 ## Conclusion.
 
